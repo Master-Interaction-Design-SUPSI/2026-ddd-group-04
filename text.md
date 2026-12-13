@@ -25,6 +25,6 @@ Evaluating these factors alongside case outcomes mapped six categories of impact
 
 [{#86D2C0|**Lethal methods and poisoning queries**}](https://www.instagram.com/p/DYQSxVuDbz-/?hl=en): seeking instructions on fatal methods, toxic mixtures, or poisoning [[NBC News: Lethal methods & poisoning|media/lethal-methods-poisoning.jpg]].
 
-Contrary to our bias expecting a {#484E5B|**pre-existing psychiatric condition**}, over half of those involved {#3B3EA6|**had no psychiatric history**}. Perceived as safe, everyday use of the tool itself can trigger a vicious circle of dependence hard to recognize until it is too late.
+Contrary to our bias expecting a {#484E5B|**pre-existing psychiatric condition**}, over half of those involved {#A9A9A9|**had no psychiatric history**}. Perceived as safe, everyday use of the tool itself can trigger a vicious circle of dependence hard to recognize until it is too late.
 
 To Altman we reply that AI companies should accept difficult moral and ethical challenges: designing **safer technologies** that truly benefit users.
